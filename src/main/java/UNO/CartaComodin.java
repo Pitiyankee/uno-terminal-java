@@ -3,7 +3,7 @@ package UNO;
 import java.io.BufferedReader;
 import java.io.FileReader;
 import java.io.IOException;
-import java.util.Scanner; // No olvidar que esto es super Necesario para pedir el color
+import java.util.Scanner;
 
 public class CartaComodin extends Carta implements Efecto, Colorable {
 

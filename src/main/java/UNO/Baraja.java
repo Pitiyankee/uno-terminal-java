@@ -47,7 +47,7 @@ public class Baraja {
         return this.cartas.remove(0);
     }
 
-    // Este metodo es necesario para ver si todo funciona al ejecutar el codigo
+    /** Devuelve las cartas que quedan en el mazo. */
     public ArrayList<Carta> getCartas() {
         return cartas;
     }
